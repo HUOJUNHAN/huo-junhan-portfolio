@@ -1,0 +1,8 @@
+声迹 ECHO · 素材鸣谢
+
+角色设计、场景与游戏原画来自《声迹 ECHO》项目素材。
+英雄模型和动效由 Three.js 在浏览器实时生成。Three.js 遵循 MIT 许可证。
+配乐来自《声迹 ECHO》原作及新增章节编曲。
+风息共鸣及新增章节的部分乐器采样来自 Versilian Studios LLC、Sam Gossner 和 VCSL 贡献者，以 CC0 1.0 提供。
+https://github.com/sgossner/VCSL
+相关开源许可与历史工具许可见 assets/licenses 目录。

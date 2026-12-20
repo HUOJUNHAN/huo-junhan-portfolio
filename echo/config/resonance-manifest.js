@@ -1,0 +1,1 @@
+window.ECHO_RESONANCE_MANIFEST={"notes":[{"note":"C","frequencyHz":261.6256,"file":"assets/audio/resonance/C.wav","durationSeconds":4},{"note":"E","frequencyHz":329.6276,"file":"assets/audio/resonance/E.wav","durationSeconds":4},{"note":"G","frequencyHz":391.9954,"file":"assets/audio/resonance/G.wav","durationSeconds":4}]};
